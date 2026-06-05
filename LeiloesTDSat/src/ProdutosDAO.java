@@ -32,9 +32,9 @@ public class ProdutosDAO {
         prep.setInt(2, produto.getValor());
         prep.setString(3, produto.getStatus());
         prep.executeUpdate();
-        JOptionPane.showMessageDialog(null, "✅ Produto cadastrado com sucesso!");
+        JOptionPane.showMessageDialog(null, "Produto cadastrado com sucesso!");
     } catch (SQLException erro) {
-        JOptionPane.showMessageDialog(null, "❌ Erro ao cadastrar: " + erro.getMessage());
+        JOptionPane.showMessageDialog(null, "Erro ao cadastrar: " + erro.getMessage());
     } finally {
         try {
             if (prep != null) prep.close();

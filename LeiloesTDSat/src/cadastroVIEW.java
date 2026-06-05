@@ -144,7 +144,7 @@ public class cadastroVIEW extends javax.swing.JFrame {
 
     private void btnCadastrarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCadastrarActionPerformed
             if (cadastroNome.getText().isEmpty() || cadastroValor.getText().isEmpty()) {
-        JOptionPane.showMessageDialog(null, "❌ Preencha todos os campos!");
+        JOptionPane.showMessageDialog(null, "Preencha todos os campos!");
         return;
     }
     
